@@ -1,0 +1,50 @@
+[
+  {
+    "case_name": "positive_get_user_min_valid_id",
+    "method": "GET",
+    "endpoint": "/users/{id}",
+    "user_id": 1,
+    "payload": null,
+    "expected_status": 200
+  },
+  {
+    "case_name": "positive_get_user_max_valid_id",
+    "method": "GET",
+    "endpoint": "/users/{id}",
+    "user_id": 10,
+    "payload": null,
+    "expected_status": 200
+  },
+  {
+    "case_name": "positive_get_user_middle_valid_id",
+    "method": "GET",
+    "endpoint": "/users/{id}",
+    "user_id": 5,
+    "payload": null,
+    "expected_status": 200
+  },
+  {
+    "case_name": "negative_get_user_just_out_of_bounds_upper",
+    "method": "GET",
+    "endpoint": "/users/{id}",
+    "user_id": 11,
+    "payload": null,
+    "expected_status": 404
+  },
+  {
+    "case_name": "negative_get_user_far_out_of_bounds",
+    "method": "GET",
+    "endpoint": "/users/{id}",
+    "user_id": 99999,
+    "payload": null,
+    "expected_status": 404
+  },
+  {
+    "case_name": "negative_get_user_invalid_non_numeric_id",
+    "method": "GET",
+    "endpoint": "/users/{id}",
+    "user_id": "abc",
+    "payload": null,
+    "expected_status": 404
+  }
+]
